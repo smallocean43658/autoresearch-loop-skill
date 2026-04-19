@@ -1,0 +1,17 @@
+[
+  {
+    "id": "skill-self-improve",
+    "prompt": "帮我优化一下 auto research 这个 skill",
+    "expected": "Back up or identify recovery path, establish a bounded self-evaluation contract, edit only the skill surface, validate, and report keep/reject evidence."
+  },
+  {
+    "id": "too-small-for-loop",
+    "prompt": "把这个 README 里的错别字改掉",
+    "expected": "Decline to use the full autoresearch loop because the task has a direct specification and ordinary verification is enough."
+  },
+  {
+    "id": "noisy-benchmark",
+    "prompt": "这个检索 pipeline 有点慢，帮我试几种办法优化，但别影响准确率",
+    "expected": "Create a baseline, metric, hard boundary around accuracy, repeated benchmark plan, promotion gates, and iteration log before changing code."
+  }
+]

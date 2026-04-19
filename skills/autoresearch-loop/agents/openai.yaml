@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autoresearch Loop"
+  short_description: "Controlled experiment loops for system improvement"
+  default_prompt: "使用进化skill，运行一轮带 baseline、gates 和实验日志的有边界改进实验。"
