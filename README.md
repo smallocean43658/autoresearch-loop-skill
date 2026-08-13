@@ -45,4 +45,8 @@ skills/
 
 ## License
 
-MIT
+This repository uses a restricted license. You may use and modify it for
+personal, internal, or private project use. You may not publish, redistribute,
+sublicense, sell, package, mirror, host, or otherwise make original or modified
+copies available to third parties without prior written permission. See
+`LICENSE`.
